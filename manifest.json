@@ -1,0 +1,26 @@
+{
+  "name": "Đại Chiến Thiên Hà",
+  "short_name": "Thiên Hà",
+  "description": "Game bắn phi thuyền không gian arcade với 4 phi thuyền, 6 màn chơi và 6 Trùm riêng biệt.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
